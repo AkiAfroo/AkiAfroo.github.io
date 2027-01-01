@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 168" width="960" height="336" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="480" height="168" rx="10" fill="#1d1f31"/>
+<text x="24" y="34" fill="#ffffff" font-size="15" font-weight="600">One attempt: 744 ms</text>
+<rect x="24" y="62" width="429.7" height="34" rx="4" fill="#7c8cff"/>
+<rect x="455.7" y="62" width="2.3" height="34" fill="#ffb454"/>
+<text x="38" y="84" fill="#10121f" font-size="13" font-weight="600">signing hardware, 740 ms</text>
+<path d="M456.8 100V118" stroke="#ffb454" stroke-width="1"/>
+<text x="458" y="134" text-anchor="end" fill="#ffb454" font-size="12.5">everything else, 4 ms</text>
+<text x="24" y="134" fill="#a9adc4" font-size="12.5">drawn to scale</text>
+</svg>
